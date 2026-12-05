@@ -1,0 +1,9 @@
+{
+  "name": "memoria",
+  "description": "Memória entre sessões para o agente: cofre de notas em Markdown, protocolo de ler antes e registrar depois, sync por git.",
+  "version": "1.0.0",
+  "author": { "name": "manoagois", "url": "https://github.com/manoagois" },
+  "repository": "https://github.com/manoagois/memoria",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "memoria", "memory", "obsidian", "segundo-cerebro", "portugues"]
+}

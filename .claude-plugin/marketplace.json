@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "memoria",
+  "description": "Memória entre sessões para o agente, num cofre do Obsidian.",
+  "owner": { "name": "manoagois" },
+  "plugins": [
+    {
+      "name": "memoria",
+      "description": "Cofre de notas, protocolo de ler antes e registrar depois, sync por git.",
+      "source": "./",
+      "category": "productivity",
+      "author": { "name": "manoagois", "url": "https://github.com/manoagois" }
+    }
+  ]
+}
